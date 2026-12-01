@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "481609393874",
+    "project_id": "archivo-predial-la-merced",
+    "storage_bucket": "archivo-predial-la-merced.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:481609393874:android:bd0b899ca65aa7baaa6f0b",
+        "android_client_info": {
+          "package_name": "com.example.la_merced"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCpCNP4CTo2-5gTRzvZoW1Nd4fqSQCaWdM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
